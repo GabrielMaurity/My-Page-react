@@ -1,24 +1,36 @@
-import logo from './logo.svg';
+// src/App.js
+
 import './App.css';
+import { FaGithub } from "react-icons/fa";
+import { FaInstagram } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
+import foto from "./assets/monkey.png";
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+  <>
+    <header>
+      <div className='header-top'>
+        <h1>Bem vindo</h1> 
+        <div className='profile'>
+          <img className='profile-photo' src={foto} alt='Foto de perfil' />
+        </div> 
+      </div>
+
+      <ul className='social-media-list'>
+        <li><a href='https://www.instagram.com/' target='blank'>Instagram <FaInstagram /></a></li>
+        <li><a href='https://www.linkedin.com/in/gabriel-maurity/' target='blank'>Linkedin <FaLinkedin /></a></li>
+        <li><a href='https://github.com/GabrielMaurity' target='blank'>Github <FaGithub /></a></li>
+      </ul>      
+    </header> 
+
+    <main>
+      <h2>Sobre mim</h2>
+      <p>lorem ipsum</p>   
+    </main> 
+  </>
+    
   );
 }
 
