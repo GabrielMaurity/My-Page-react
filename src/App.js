@@ -1,34 +1,22 @@
-// src/App.js
-
 import './App.css';
-import { FaGithub } from "react-icons/fa";
-import { FaInstagram } from "react-icons/fa";
-import { FaLinkedin } from "react-icons/fa";
-import foto from "./assets/monkey.png";
-
+import SocialMenu from './components/Menu';
+import ContactForm from './components/ContactForm';
 
 function App() {
   return (
   <>
-    <header>
-      <div className='header-top'>
-        <h1>Bem vindo</h1> 
-        <div className='profile'>
-          <img className='profile-photo' src={foto} alt='Foto de perfil' />
-        </div> 
-      </div>
+    <SocialMenu />
+    <div className='app-header'>
+      <h1 className='header-title'>Gabriel de Freitas Maurity</h1> 
+      <p className='about-me-text'>Hello, i'm a frontend developer and designer.</p>    
+    </div>
 
-      <ul className='social-media-list'>
-        <li><a href='https://www.instagram.com/' target='blank'>Instagram <FaInstagram /></a></li>
-        <li><a href='https://www.linkedin.com/in/gabriel-maurity/' target='blank'>Linkedin <FaLinkedin /></a></li>
-        <li><a href='https://github.com/GabrielMaurity' target='blank'>Github <FaGithub /></a></li>
-      </ul>      
-    </header> 
 
-    <main>
-      <h2>Sobre mim</h2>
-      <p>lorem ipsum</p>   
-    </main> 
+
+    <footer className='app-footer'>
+      <h1 className='footer-title'>Lets Connect</h1>
+      <ContactForm />
+    </footer>  
   </>
     
   );

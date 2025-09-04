@@ -1,0 +1,40 @@
+.social-menu-container {
+  position: fixed;
+  bottom: 0;
+  left: 30px; 
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.social-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon {
+  font-size: 24px; /* Tamanho do ícone */
+  color: #edede9; /* Cor do ícone (cinza escuro) */
+  margin-bottom: 25px; /* Espaçamento entre os ícones */
+  transition: color 0.3s ease; /* Efeito suave na mudança de cor */
+}
+#icon-github:hover {
+  color: #000000; 
+}
+
+#icon-instagram:hover {
+  color: #e1306c; 
+}
+
+#icon-linkedin:hover {
+  color: #3498db; 
+}
+
+.line {
+  width: 1px;
+  height: 150px; /* Altura da linha, ajuste conforme necessário */
+  background-color: #edede9; /* Cor da linha */
+  margin-top: 10px; /* Espaço entre o último ícone e a linha */
+}
